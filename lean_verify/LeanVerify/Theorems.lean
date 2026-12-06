@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms chemoreceptor_chemical_ph_reentrancy_blocked
+#print axioms chemoreceptor_chemical_ph_underpaid_rejected
+#print axioms chemoreceptor_chemical_ph_zero_owner_rejected
+#print axioms chemoreceptor_chemical_ph_mint_preserves_cap
+#print axioms chemoreceptor_chemical_ph_mint_conserves_supply_diff
+end LeanVerify
