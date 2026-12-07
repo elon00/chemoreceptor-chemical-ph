@@ -1,12 +1,9 @@
+-- Grounded in chemoreceptor-chemical-ph (contracts/QmoosaLaunchpadToken.sol, contracts/core/BaseDappContract.sol, contracts/interfaces/IBaseDapp.sol, test/BaseDappContract.t.sol)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
+def chemoreceptor_chemical_phUnitCostWei : Nat := 100000
+def chemoreceptor_chemical_phMaxCap : Nat := 10000
+def chemoreceptor_chemical_phDecimals : Nat := 18
+inductive ChemoreceptorChemicalPhErr where
+  | ok | unauthorized | reentrancyDetected | zeroAddress | underpaid | capExceeded
   deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
 end LeanVerify
